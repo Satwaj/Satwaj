@@ -12,7 +12,7 @@ Final-year IT student building AI agents, Kubernetes-based infrastructure, and p
 
 ## About
 
-- B.E. Information Technology, Matoshri College of Engineering and Research Centre, Nashik — Expected 2027, CGPA 8.5/10
+- B.E. Information Technology, Matoshri College of Engineering and Research Centre, Nashik — Expected 2027, CGPA 9.45/10
 - Build full-stack, cloud-native, AI-powered applications end to end — architecture through deployment
 - Working with Kubernetes, Docker, and microservices; designing for AWS
 - Focused on AI agent workflows: LangChain, LangGraph, RAG pipelines
